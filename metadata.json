@@ -1,0 +1,6 @@
+{
+  "name": "English AI Coach",
+  "description": "An intelligent English Coach helping busy learners go from B1 to C1 in 90 days, specifically optimized for Apple Developer Academy interviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
